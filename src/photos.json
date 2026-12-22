@@ -1,0 +1,98 @@
+{
+ "hero": {
+  "alt": "夕暮れに明かりが灯る、大きな木のある住宅",
+  "by": "夕暮れに明かりが灯る、大きな木のある住宅",
+  "lic": "Unsplash License",
+  "url": "https://images.unsplash.com/photo-1600585154340-be6161a56a0c"
+ },
+ "kitchen": {
+  "alt": "木と白いカウンターの明るい台所",
+  "by": "木と白いカウンターの明るい台所",
+  "lic": "Unsplash License",
+  "url": "https://images.unsplash.com/photo-1600585152220-90363fe7e115"
+ },
+ "bath": {
+  "alt": "石壁の浴室に置かれた浴槽",
+  "by": "石壁の浴室に置かれた浴槽",
+  "lic": "Unsplash License",
+  "url": "https://images.unsplash.com/photo-1507652313519-d4e9174996dd"
+ },
+ "toilet": {
+  "alt": "植物を飾った白いトイレと洗面台",
+  "by": "植物を飾った白いトイレと洗面台",
+  "lic": "Unsplash License",
+  "url": "https://images.unsplash.com/photo-1552321554-5fefe8c9ef14"
+ },
+ "laundry": {
+  "alt": "白い洗濯機と棚のある洗濯室",
+  "by": "白い洗濯機と棚のある洗濯室",
+  "lic": "Unsplash License",
+  "url": "https://images.unsplash.com/photo-1626806787461-102c1bfaaea1"
+ },
+ "house": {
+  "alt": "木と石の外壁の住宅",
+  "by": "木と石の外壁の住宅",
+  "lic": "Unsplash License",
+  "url": "https://images.unsplash.com/photo-1600566753190-17f0baa2a6c3"
+ },
+ "trap": {
+  "alt": "浴槽と真ちゅうの水栓",
+  "by": "浴槽と真ちゅうの水栓",
+  "lic": "Unsplash License",
+  "url": "https://images.unsplash.com/photo-1585704032915-c3400ca199e7"
+ },
+ "jet": {
+  "alt": "蛇口から勢いよく流れる水",
+  "by": "蛇口から勢いよく流れる水",
+  "lic": "Unsplash License",
+  "url": "https://images.unsplash.com/photo-1521207418485-99c705420785"
+ },
+ "camera": {
+  "alt": "壁に並ぶ太い配管",
+  "by": "壁に並ぶ太い配管",
+  "lic": "Unsplash License",
+  "url": "https://images.unsplash.com/photo-1538474705339-e87de81450e8"
+ },
+ "repair": {
+  "alt": "並んだペンチなどの工具",
+  "by": "並んだペンチなどの工具",
+  "lic": "Unsplash License",
+  "url": "https://images.unsplash.com/photo-1530124566582-a618bc2615dc"
+ },
+ "dig": {
+  "alt": "作業現場のショベルカー",
+  "by": "作業現場のショベルカー",
+  "lic": "Unsplash License",
+  "url": "https://images.unsplash.com/photo-1580901368919-7738efb0f87e"
+ },
+ "root": {
+  "alt": "枝を広げた大きな木",
+  "by": "枝を広げた大きな木",
+  "lic": "Unsplash License",
+  "url": "https://images.unsplash.com/photo-1502082553048-f009c37129b9"
+ },
+ "lid": {
+  "alt": "木々に囲まれた緑の庭",
+  "by": "木々に囲まれた緑の庭",
+  "lic": "Unsplash License",
+  "url": "https://images.unsplash.com/photo-1598902108854-10e335adac99"
+ },
+ "paper": {
+  "alt": "書類に記入する手元",
+  "by": "書類に記入する手元",
+  "lic": "Unsplash License",
+  "url": "https://images.unsplash.com/photo-1450101499163-c8848c66ca85"
+ },
+ "water": {
+  "alt": "静かに波打つ水面",
+  "by": "静かに波打つ水面",
+  "lic": "Unsplash License",
+  "url": "https://images.unsplash.com/photo-1518837695005-2083093ee35b"
+ },
+ "wash": {
+  "alt": "白い洗濯機と棚のある洗濯室",
+  "by": "白い洗濯機と棚のある洗濯室",
+  "lic": "Unsplash License",
+  "url": "https://images.unsplash.com/photo-1626806787461-102c1bfaaea1"
+ }
+}
